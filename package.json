@@ -1,0 +1,9 @@
+{
+  "name": "vue-3-ssr-example-no-build",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "pinia": "3.0.4",
+    "vue": "3.5.24"
+  }
+}
